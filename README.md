@@ -1,4 +1,4 @@
-# Lo-lo Audio Software website — 7 projects
+# Lo-lo Audio Software website — 8 projects
 
 Official website: https://lo-lo78.github.io/  
 Website repository: https://github.com/Lo-lo78/Lo-lo78.github.io
@@ -12,6 +12,7 @@ Website repository: https://github.com/Lo-lo78/Lo-lo78.github.io
 - LReaParams
 - Biscot1 Synth (`Biscot1-Synth`)
 - LSpectrum 4.5dB Analyzer (`LSpectrum`)
+- LSFX (`LSFX`) — modular multitimbral SF2/SFZ instrument
 
 ## Publishing this website
 
@@ -33,7 +34,8 @@ It fetches additional release pages only when a repository contains more than 10
 After a new stable release is published, refreshing the website fetches the new version and total again (subject to GitHub API availability and caching). No access token, extra job, database, analytics, or third-party tracking is necessary.
 
 Recognized Windows archive naming:
-- Most VST3 projects, including LSpectrum: `*.vst3.zip` or a `.zip` name containing `vst3`.
+- Most VST3 projects, including LSpectrum and LSFX: `*.vst3.zip` or a `.zip` name containing `vst3`.
+- LSFX: `LSFX.0.99.1.Windows.x64.VST3.zip` (and future versions matching the VST3 ZIP convention).
 - Biscot1 Synth: `Biscot1.Synth-*-Windows-x64.zip`.
 - LReaParams: Windows x64 Setup ZIP/EXE.
 
